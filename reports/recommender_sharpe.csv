@@ -1,0 +1,41 @@
+amfi_code,risk_grade,sharpe_ratio,scheme_name
+119551,Moderate,0.88,SBI Bluechip Fund - Regular Plan - Growth
+119552,Moderate,0.81,SBI Bluechip Fund - Direct Plan - Growth
+119598,Very High,0.94,SBI Small Cap Fund - Regular Plan - Growth
+119599,Very High,0.93,SBI Small Cap Fund - Direct Plan - Growth
+119120,Low,1.52,SBI Magnum Gilt Fund - Regular Plan - Growth
+100016,Moderate,1.06,HDFC Top 100 Fund - Regular Plan - Growth
+125497,Moderate,0.96,HDFC Top 100 Fund - Direct Plan - Growth
+100033,High,0.87,HDFC Mid-Cap Opportunities Fund - Regular - Growth
+125498,High,0.8,HDFC Mid-Cap Opportunities Fund - Direct - Growth
+100025,Low,1.84,HDFC Short Term Debt Fund - Regular - Growth
+120503,Moderate,0.82,ICICI Pru Bluechip Fund - Regular - Growth
+120504,Moderate,1.03,ICICI Pru Bluechip Fund - Direct - Growth
+120505,High,0.95,ICICI Pru Midcap Fund - Regular - Growth
+120506,Moderately High,0.98,ICICI Pru Value Discovery Fund - Regular - Growth
+120507,Low,7.68,ICICI Pru Liquid Fund - Regular - Growth
+118632,Moderate,1.0,Nippon India Large Cap Fund - Regular - Growth
+118633,Moderate,0.88,Nippon India Large Cap Fund - Direct - Growth
+118634,Very High,0.81,Nippon India Small Cap Fund - Regular - Growth
+118635,Moderate,0.91,Nippon India ETF Nifty 50 BeES
+118636,Low,1.33,Nippon India Gilt Securities Fund - Regular - Growth
+120841,Moderate,0.87,Kotak Bluechip Fund - Regular - Growth
+120842,High,0.96,Kotak Emerging Equity Fund - Regular - Growth
+120843,Moderately High,0.98,Kotak Flexicap Fund - Regular - Growth
+120844,Low,6.18,Kotak Liquid Fund - Regular - Growth
+119092,Moderate,0.85,Axis Bluechip Fund - Regular - Growth
+119093,Moderate,0.87,Axis Bluechip Fund - Direct - Growth
+119094,High,0.8,Axis Midcap Fund - Regular - Growth
+119095,Very High,0.84,Axis Small Cap Fund - Regular - Growth
+101206,Moderate,0.98,ABSL Frontline Equity Fund - Regular - Growth
+101207,Very High,0.9,ABSL Small Cap Fund - Regular - Growth
+101208,Low,5.14,ABSL Liquid Fund - Regular - Growth
+102885,Moderate,0.93,UTI Nifty 50 Index Fund - Regular - Growth
+102886,High,0.82,UTI Mid Cap Fund - Regular - Growth
+102887,Moderately High,0.96,UTI Flexi Cap Fund - Regular - Growth
+148567,Moderate,1.06,Mirae Asset Large Cap Fund - Regular - Growth
+148568,Moderately High,0.91,Mirae Asset Emerging Bluechip Fund - Regular - Growth
+148569,High,0.8,Mirae Asset Tax Saver Fund - Regular - Growth
+149322,Moderate,0.92,DSP Top 100 Equity Fund - Regular - Growth
+149323,High,0.9,DSP Midcap Fund - Regular - Growth
+149324,Very High,0.8,DSP Small Cap Fund - Regular - Growth
