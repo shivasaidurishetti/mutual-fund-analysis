@@ -1,0 +1,11 @@
+amfi_code,scheme_name,benchmark,tracking_error_annualized,observations
+119092,Axis Bluechip Fund - Regular - Growth,NIFTY50,0.1922045533792453,785
+119092,Axis Bluechip Fund - Regular - Growth,NIFTY100,0.1858209409998254,785
+100016,HDFC Top 100 Fund - Regular Plan - Growth,NIFTY50,0.1946609667504284,785
+100016,HDFC Top 100 Fund - Regular Plan - Growth,NIFTY100,0.19534541825693688,785
+102886,UTI Mid Cap Fund - Regular - Growth,NIFTY50,0.22346191760752046,785
+102886,UTI Mid Cap Fund - Regular - Growth,NIFTY100,0.223294629944714,785
+100025,HDFC Short Term Debt Fund - Regular - Growth,NIFTY50,0.13522050395083005,785
+100025,HDFC Short Term Debt Fund - Regular - Growth,NIFTY100,0.13360686214981282,785
+101208,ABSL Liquid Fund - Regular - Growth,NIFTY50,0.12835003494639846,785
+101208,ABSL Liquid Fund - Regular - Growth,NIFTY100,0.12763989399159054,785
