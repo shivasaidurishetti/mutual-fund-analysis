@@ -252,10 +252,10 @@ scorecard["return_3yr_score_input"] = (
 )
 
 rank_specs = {
-    "return_rank": ("return_3yr_score_input", False),
-    "sharpe_rank": ("sharpe_ratio_calculated", False),
-    "alpha_rank": ("alpha_annual_pct", False),
-    "expense_rank": ("expense_ratio_pct", True),
+    "return_rank": ("return_3yr_score_input", True),
+    "sharpe_rank": ("sharpe_ratio_calculated", True),
+    "alpha_rank": ("alpha_annual_pct", True),
+    "expense_rank": ("expense_ratio_pct", False),
     "drawdown_rank": ("max_drawdown_pct", True)
 }
 
